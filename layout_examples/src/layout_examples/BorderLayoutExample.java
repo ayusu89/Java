@@ -1,6 +1,5 @@
 package layout_examples;
 import java.awt.BorderLayout;
-import java.awt.HeadlessException;
 import javax.swing.JButton;
 import javax.swing.JFrame;
 
