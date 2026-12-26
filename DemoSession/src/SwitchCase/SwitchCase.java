@@ -32,6 +32,7 @@ public class SwitchCase
      price = scn.nextFloat();
      System.out.println("Enter your Vehicle Type ");
      System.out.println(" Vehicle Registerged Successfully ");
+     type = scn.nextLine();
      
          case 2 :
             System.out.println("** List Of Vehicle **");
