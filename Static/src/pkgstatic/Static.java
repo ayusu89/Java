@@ -7,7 +7,8 @@ public class Static
     int roll;
     static String college = "EEC";
 
-    Static(int r) {
+    Static(int r)
+    {
         roll = r;
     }
 
