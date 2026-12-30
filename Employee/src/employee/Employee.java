@@ -1,6 +1,7 @@
 
 package employee;
-public class Employee {
+public class Employee 
+{
 
     // Public instance variable
     public String name;
@@ -9,7 +10,8 @@ public class Employee {
     private double salary;
 
     // Constructor
-    public Employee(String empName) {
+    public Employee(String empName) 
+    {
         name = empName;
     }
 
