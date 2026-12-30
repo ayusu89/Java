@@ -98,6 +98,11 @@ public class RegistrationForm extends JFrame implements ActionListener
         p.add(b1);
 
         add(p);
+        JLabel title = new JLabel("REGISTRATION FORM", JLabel.CENTER);
+        title.setFont(new Font("Arial", Font.BOLD, 20));
+
+        add(title, BorderLayout.NORTH);   // heading at the top
+        add(p, BorderLayout.CENTER);      // form below it
         setVisible(true);
     }
 
