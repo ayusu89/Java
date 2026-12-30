@@ -99,7 +99,7 @@ public class RegistrationForm extends JFrame implements ActionListener
 
         add(p);
         JLabel title = new JLabel("REGISTRATION FORM", JLabel.CENTER);
-        title.setFont(new Font("Arial", Font.BOLD, 20));
+        title.setFont(new Font("Arial", Font.BOLD, 14));
 
         add(title, BorderLayout.NORTH);   // heading at the top
         add(p, BorderLayout.CENTER);      // form below it
@@ -108,7 +108,8 @@ public class RegistrationForm extends JFrame implements ActionListener
 
     // Event Handling Method
     @Override
-    public void actionPerformed(ActionEvent e) {
+    public void actionPerformed(ActionEvent e) 
+    {
 
         String name = t1.getText();
         String email = t2.getText();
