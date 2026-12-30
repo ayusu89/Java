@@ -5,7 +5,7 @@ public class Static
 {
     
     int roll;
-    static String college = "ABC College";
+    static String college = "EEC";
 
     Static(int r) {
         roll = r;
